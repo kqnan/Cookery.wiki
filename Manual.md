@@ -1,9 +1,9 @@
-前三步是必要的配置步骤，其余的可选  
-# 第一步 创建自己的食谱
-在recipes.yml中可以创建自己的食谱  
-一个例子如下：  
+The first three steps are neccessary.Others are optional 
+# Step1 Create your own recipe
+In recipes.yml you can create your own recipe  
+An Example ：  
 ![image](https://user-images.githubusercontent.com/81501225/215433215-d75e5ae5-6cab-48a9-9e52-9df66d2bd67e.png)
-* gradients代表制作这个食谱需要的原料
+* "gradients"代表制作这个食谱需要的原料
 * time代表制作需要的时间
 * chance代表制作基础成功率
 * require_level代表玩家制作所需的最小等级（当玩家等级高于这个值时，成功率会增加。在config.yml中upgrade_success_chance配置）
